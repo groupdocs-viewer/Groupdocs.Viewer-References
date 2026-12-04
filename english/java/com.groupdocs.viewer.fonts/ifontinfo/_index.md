@@ -5,7 +5,8 @@ description: Common interface for all fonts that can be extracted from document 
 type: docs
 weight: 20
 url: /java/com.groupdocs.viewer.fonts/ifontinfo/
----```
+---
+```
 public interface IFontInfo
 ```
 

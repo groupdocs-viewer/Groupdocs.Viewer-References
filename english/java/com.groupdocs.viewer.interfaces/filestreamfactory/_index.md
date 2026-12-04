@@ -5,7 +5,8 @@ description: Defines methods that are required for instantiating and releasing a
 type: docs
 weight: 15
 url: /java/com.groupdocs.viewer.interfaces/filestreamfactory/
----```
+---
+```
 public interface FileStreamFactory
 ```
 

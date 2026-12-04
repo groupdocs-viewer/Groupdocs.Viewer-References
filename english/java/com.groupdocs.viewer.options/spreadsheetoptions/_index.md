@@ -6,6 +6,7 @@ type: docs
 weight: 31
 url: /java/com.groupdocs.viewer.options/spreadsheetoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

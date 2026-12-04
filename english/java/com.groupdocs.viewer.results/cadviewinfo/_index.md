@@ -6,6 +6,7 @@ type: docs
 weight: 13
 url: /java/com.groupdocs.viewer.results/cadviewinfo/
 ---
+
 **All Implemented Interfaces:**
 [com.groupdocs.viewer.results.ViewInfo](../../com.groupdocs.viewer.results/viewinfo)
 ```

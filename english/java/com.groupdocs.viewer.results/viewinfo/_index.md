@@ -5,7 +5,8 @@ description: Represents view information for a generic document.
 type: docs
 weight: 27
 url: /java/com.groupdocs.viewer.results/viewinfo/
----```
+---
+```
 public interface ViewInfo
 ```
 

@@ -5,7 +5,8 @@ description: Releases a stream that was instantiated by the method associated wi
 type: docs
 weight: 19
 url: /java/com.groupdocs.viewer.interfaces/releaseresourcestream/
----```
+---
+```
 public interface ReleaseResourceStream
 ```
 

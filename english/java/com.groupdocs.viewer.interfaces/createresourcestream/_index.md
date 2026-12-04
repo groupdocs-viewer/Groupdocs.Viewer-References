@@ -5,7 +5,8 @@ description: Represents an interface that instantiates a stream used to write ou
 type: docs
 weight: 12
 url: /java/com.groupdocs.viewer.interfaces/createresourcestream/
----```
+---
+```
 public interface CreateResourceStream
 ```
 

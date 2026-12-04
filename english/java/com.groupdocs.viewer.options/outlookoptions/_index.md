@@ -6,6 +6,7 @@ type: docs
 weight: 20
 url: /java/com.groupdocs.viewer.options/outlookoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

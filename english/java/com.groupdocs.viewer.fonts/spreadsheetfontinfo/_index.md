@@ -6,6 +6,7 @@ type: docs
 weight: 16
 url: /java/com.groupdocs.viewer.fonts/spreadsheetfontinfo/
 ---
+
 **Inheritance:**
 java.lang.Object
 

@@ -3,9 +3,10 @@ title: Position
 second_title: GroupDocs.Viewer for Java API Reference
 description: Defines watermark position.
 type: docs
-weight: 43
+weight: 44
 url: /java/com.groupdocs.viewer.options/position/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

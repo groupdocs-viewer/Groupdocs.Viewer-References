@@ -3,9 +3,10 @@ title: NotSupportedException
 second_title: GroupDocs.Viewer for Java API Reference
 description: This exception is thrown when the requested operation is not supported.
 type: docs
-weight: 14
+weight: 16
 url: /java/com.groupdocs.viewer.exception/notsupportedexception/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeException, com.aspose.ms.System.Exception, com.groupdocs.foundation.exception.GroupDocsException, [com.groupdocs.viewer.exception.GroupDocsViewerException](../../com.groupdocs.viewer.exception/groupdocsviewerexception)
 ```

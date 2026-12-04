@@ -6,6 +6,7 @@ type: docs
 weight: 16
 url: /java/com.groupdocs.viewer.options/htmlviewoptions/
 ---
+
 **Inheritance:**
 java.lang.Object, [com.groupdocs.viewer.options.BaseViewOptions](../../com.groupdocs.viewer.options/baseviewoptions), [com.groupdocs.viewer.options.ViewOptions](../../com.groupdocs.viewer.options/viewoptions)
 ```

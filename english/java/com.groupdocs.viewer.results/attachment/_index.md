@@ -5,7 +5,8 @@ description: Represents an attachment file contained by an email message archive
 type: docs
 weight: 12
 url: /java/com.groupdocs.viewer.results/attachment/
----```
+---
+```
 public interface Attachment
 ```
 

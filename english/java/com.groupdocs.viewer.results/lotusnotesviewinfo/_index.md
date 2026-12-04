@@ -6,6 +6,7 @@ type: docs
 weight: 19
 url: /java/com.groupdocs.viewer.results/lotusnotesviewinfo/
 ---
+
 **All Implemented Interfaces:**
 [com.groupdocs.viewer.results.ViewInfo](../../com.groupdocs.viewer.results/viewinfo)
 ```

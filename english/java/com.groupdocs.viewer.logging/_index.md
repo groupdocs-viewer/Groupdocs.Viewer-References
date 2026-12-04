@@ -7,6 +7,7 @@ weight: 18
 url: /java/com.groupdocs.viewer.logging/
 ---
 
+
 The package provides classes for configuring the logging system in GroupDocs.Viewer.
 
 

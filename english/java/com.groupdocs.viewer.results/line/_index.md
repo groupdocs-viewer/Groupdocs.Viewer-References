@@ -6,6 +6,7 @@ type: docs
 weight: 18
 url: /java/com.groupdocs.viewer.results/line/
 ---
+
 **All Implemented Interfaces:**
 com.groupdocs.viewer.results.TextElement, java.io.Serializable
 ```

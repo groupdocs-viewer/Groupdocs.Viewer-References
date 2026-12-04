@@ -3,9 +3,10 @@ title: PageSize
 second_title: GroupDocs.Viewer for Java API Reference
 description: The size of the page.
 type: docs
-weight: 42
+weight: 43
 url: /java/com.groupdocs.viewer.options/pagesize/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

@@ -6,6 +6,7 @@ type: docs
 weight: 15
 url: /java/com.groupdocs.viewer.options/filename/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

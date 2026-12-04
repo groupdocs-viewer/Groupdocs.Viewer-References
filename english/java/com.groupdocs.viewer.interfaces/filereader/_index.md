@@ -6,6 +6,7 @@ type: docs
 weight: 14
 url: /java/com.groupdocs.viewer.interfaces/filereader/
 ---
+
 **All Implemented Interfaces:**
 java.io.Closeable
 ```

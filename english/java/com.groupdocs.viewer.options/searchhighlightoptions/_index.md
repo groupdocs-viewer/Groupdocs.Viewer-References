@@ -6,6 +6,7 @@ type: docs
 weight: 28
 url: /java/com.groupdocs.viewer.options/searchhighlightoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

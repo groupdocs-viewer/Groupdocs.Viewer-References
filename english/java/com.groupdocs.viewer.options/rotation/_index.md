@@ -3,9 +3,10 @@ title: Rotation
 second_title: GroupDocs.Viewer for Java API Reference
 description: Contains page rotation in degrees clockwise.
 type: docs
-weight: 45
+weight: 46
 url: /java/com.groupdocs.viewer.options/rotation/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

@@ -6,6 +6,7 @@ type: docs
 weight: 11
 url: /java/com.groupdocs.viewer.drawing/image2dformat/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

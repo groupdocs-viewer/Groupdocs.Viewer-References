@@ -7,6 +7,7 @@ weight: 17
 url: /java/com.groupdocs.viewer.interfaces/
 ---
 
+
 The package provides interfaces for instantiating and releasing the output document and its resources.
 
 

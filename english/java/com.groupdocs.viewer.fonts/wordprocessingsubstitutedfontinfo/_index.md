@@ -6,6 +6,7 @@ type: docs
 weight: 18
 url: /java/com.groupdocs.viewer.fonts/wordprocessingsubstitutedfontinfo/
 ---
+
 **Inheritance:**
 java.lang.Object
 

@@ -6,6 +6,7 @@ type: docs
 weight: 11
 url: /java/com.groupdocs.viewer/metered/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

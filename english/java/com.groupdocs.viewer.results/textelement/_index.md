@@ -5,7 +5,8 @@ description: Represents a generic text element.
 type: docs
 weight: 26
 url: /java/com.groupdocs.viewer.results/textelement/
----```
+---
+```
 public interface TextElement<T>
 ```
 

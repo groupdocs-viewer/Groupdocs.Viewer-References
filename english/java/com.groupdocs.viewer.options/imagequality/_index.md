@@ -3,9 +3,10 @@ title: ImageQuality
 second_title: GroupDocs.Viewer for Java API Reference
 description: The quality of images in the output HTML contained by the PDF documents.
 type: docs
-weight: 41
+weight: 42
 url: /java/com.groupdocs.viewer.options/imagequality/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

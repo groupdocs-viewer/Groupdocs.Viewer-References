@@ -6,6 +6,7 @@ type: docs
 weight: 13
 url: /java/com.groupdocs.viewer.utils/pathutils/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

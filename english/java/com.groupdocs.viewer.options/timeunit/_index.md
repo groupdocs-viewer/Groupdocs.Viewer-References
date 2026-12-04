@@ -3,9 +3,10 @@ title: TimeUnit
 second_title: GroupDocs.Viewer for Java API Reference
 description: Time unit of the project duration.
 type: docs
-weight: 47
+weight: 48
 url: /java/com.groupdocs.viewer.options/timeunit/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

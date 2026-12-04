@@ -6,6 +6,7 @@ type: docs
 weight: 12
 url: /java/com.groupdocs.viewer.options/baseviewoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```
@@ -45,9 +46,9 @@ specific document formats.
  |
 | [setRemoveComments(boolean value)](#setRemoveComments-boolean-) | Disables rendering comments when set to true.
  |
-| [isRenderNotes()](#isRenderNotes--) | Enables rendering notes.
+| [isRenderNotes()](#isRenderNotes--) | Enables rendering notes and annotations for some formats.
  |
-| [setRenderNotes(boolean value)](#setRenderNotes-boolean-) | Enables rendering notes.
+| [setRenderNotes(boolean value)](#setRenderNotes-boolean-) | Enables rendering notes and annotations for some formats.
  |
 | [isRenderHiddenPages()](#isRenderHiddenPages--) | Enables rendering of hidden pages.
  |
@@ -223,10 +224,17 @@ public final boolean isRenderNotes()
 ```
 
 
-Enables rendering notes.
+Enables rendering notes and annotations for some formats.
 
 
-Some files, such as presentations or Microsoft project files, may contain notes. By default, GroupDocs.Viewer does not render notes. To do this, set this property to true.
+Some formats, such as presentations or Microsoft Project files, may contain notes.
+PDF files may also have popup annotations (balloon hints) that are hidden by default and visible
+in a PDF viewer only when pointing at them. By default, GroupDocs.Viewer does not render such
+notes and annotations (
+false
+). Set this property to 
+true
+ to render them.
 For code example, see the [documentation](../https://docs.groupdocs.com/viewer/java/render-presentations/#render-speaker-notes).
 
 
@@ -239,13 +247,13 @@ public final void setRenderNotes(boolean value)
 ```
 
 
-Enables rendering notes.
+Enables rendering notes and annotations for some formats.
 
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | boolean |  true  if notes should be rendered,  false  otherwise.
+| value | boolean |  true  if notes/annotations should be rendered,  false  otherwise.
  |
 
 ### isRenderHiddenPages() {#isRenderHiddenPages--}

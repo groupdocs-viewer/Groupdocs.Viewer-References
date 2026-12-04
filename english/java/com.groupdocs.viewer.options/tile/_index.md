@@ -6,6 +6,7 @@ type: docs
 weight: 33
 url: /java/com.groupdocs.viewer.options/tile/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

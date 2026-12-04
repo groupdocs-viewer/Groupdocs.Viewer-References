@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /java/com.groupdocs.viewer.caching.extra/cacheablefactory/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

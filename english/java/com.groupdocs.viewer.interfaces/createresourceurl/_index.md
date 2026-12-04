@@ -5,7 +5,8 @@ description: Represents an interface that creates a URL for an HTML resource.
 type: docs
 weight: 13
 url: /java/com.groupdocs.viewer.interfaces/createresourceurl/
----```
+---
+```
 public interface CreateResourceUrl
 ```
 

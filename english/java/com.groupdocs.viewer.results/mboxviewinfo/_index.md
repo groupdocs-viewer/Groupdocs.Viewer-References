@@ -6,6 +6,7 @@ type: docs
 weight: 21
 url: /java/com.groupdocs.viewer.results/mboxviewinfo/
 ---
+
 **All Implemented Interfaces:**
 [com.groupdocs.viewer.results.ViewInfo](../../com.groupdocs.viewer.results/viewinfo)
 ```

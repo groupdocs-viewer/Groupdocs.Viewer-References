@@ -3,9 +3,10 @@ title: PasswordRequiredException
 second_title: GroupDocs.Viewer for Java API Reference
 description: This exception is thrown when a password is required to load the document.
 type: docs
-weight: 15
+weight: 17
 url: /java/com.groupdocs.viewer.exception/passwordrequiredexception/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeException, com.aspose.ms.System.Exception, com.groupdocs.foundation.exception.GroupDocsException, [com.groupdocs.viewer.exception.GroupDocsViewerException](../../com.groupdocs.viewer.exception/groupdocsviewerexception)
 ```
