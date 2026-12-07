@@ -6,6 +6,7 @@ type: docs
 weight: 12
 url: /java/com.groupdocs.viewer.utils/memorycleaner/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

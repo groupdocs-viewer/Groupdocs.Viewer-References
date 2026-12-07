@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /java/com.groupdocs.viewer.fonts/folderfontsource/
 ---
+
 **Inheritance:**
 java.lang.Object
 

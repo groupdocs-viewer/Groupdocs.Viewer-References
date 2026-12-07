@@ -6,6 +6,7 @@ type: docs
 weight: 10
 url: /java/com.groupdocs.viewer.drawing.rgb24color/knowncolors/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

@@ -6,6 +6,7 @@ type: docs
 weight: 22
 url: /java/com.groupdocs.viewer.options/pdfoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```
@@ -91,6 +92,10 @@ PdfOptions
 | [isAnalyzeFonts()](#isAnalyzeFonts--) | Replaces fonts as necessary to ensure all characters in the text can be displayed.
  |
 | [setAnalyzeFonts(boolean analyzeFonts)](#setAnalyzeFonts-boolean-) | Replaces fonts as necessary to ensure all characters in the text can be displayed.
+ |
+| [isFixThaiMarks()](#isFixThaiMarks--) | When rendering PDF to HTML format the produced HTML documents may have stranded Thai marks.
+ |
+| [setFixThaiMarks(boolean fixThaiMarks)](#setFixThaiMarks-boolean-) | When rendering PDF to HTML format the produced HTML documents may have stranded Thai marks.
  |
 | [isDisableFontLicenseVerifications()](#isDisableFontLicenseVerifications--) | Disable any license restrictions for all fonts in current XPS/OXPS document.
  |
@@ -548,6 +553,39 @@ Replaces fonts as necessary to ensure all characters in the text can be displaye
 | Parameter | Type | Description |
 | --- | --- | --- |
 | analyzeFonts | boolean | true if the fonts should be displayed, false otherwise.
+ |
+
+### isFixThaiMarks() {#isFixThaiMarks--}
+```
+public boolean isFixThaiMarks()
+```
+
+
+When rendering PDF to HTML format the produced HTML documents may have stranded Thai marks. This option, when enabled, applies special Thai glyphs analyzer and tries to fix these issues. By default is disabled ( false ). When enabled, may significantly degrade performance.
+
+
+This option is applicable only when rendering input PDF to output HTML with embedded resources only; HTML with external resources are not supported yet.
+
+
+**Returns:**
+boolean -  true  if Thai marks fixing is enabled,  false  otherwise.
+
+### setFixThaiMarks(boolean fixThaiMarks) {#setFixThaiMarks-boolean-}
+```
+public void setFixThaiMarks(boolean fixThaiMarks)
+```
+
+
+When rendering PDF to HTML format the produced HTML documents may have stranded Thai marks. This option, when enabled, applies special Thai glyphs analyzer and tries to fix these issues. By default is disabled ( false ). When enabled, may significantly degrade performance.
+
+
+This option is applicable only when rendering input PDF to output HTML with embedded resources only; HTML with external resources are not supported yet.
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fixThaiMarks | boolean |  true  to enable Thai marks fixing,  false  to disable it.
  |
 
 ### isDisableFontLicenseVerifications() {#isDisableFontLicenseVerifications--}

@@ -5,7 +5,8 @@ description: Defines the methods that are required for creating a resource URL i
 type: docs
 weight: 20
 url: /java/com.groupdocs.viewer.interfaces/resourcestreamfactory/
----```
+---
+```
 public interface ResourceStreamFactory
 ```
 

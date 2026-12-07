@@ -6,6 +6,7 @@ type: docs
 weight: 37
 url: /java/com.groupdocs.viewer.options/watermark/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

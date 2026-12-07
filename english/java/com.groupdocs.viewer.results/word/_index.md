@@ -6,6 +6,7 @@ type: docs
 weight: 28
 url: /java/com.groupdocs.viewer.results/word/
 ---
+
 **All Implemented Interfaces:**
 com.groupdocs.viewer.results.TextElement, java.io.Serializable
 ```

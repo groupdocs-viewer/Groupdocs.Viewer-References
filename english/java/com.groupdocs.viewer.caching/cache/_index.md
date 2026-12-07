@@ -5,7 +5,8 @@ description: Defines methods required for storing rendered documents and documen
 type: docs
 weight: 12
 url: /java/com.groupdocs.viewer.caching/cache/
----```
+---
+```
 public interface Cache
 ```
 

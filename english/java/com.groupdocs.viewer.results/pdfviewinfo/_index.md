@@ -6,6 +6,7 @@ type: docs
 weight: 24
 url: /java/com.groupdocs.viewer.results/pdfviewinfo/
 ---
+
 **All Implemented Interfaces:**
 [com.groupdocs.viewer.results.ViewInfo](../../com.groupdocs.viewer.results/viewinfo)
 ```

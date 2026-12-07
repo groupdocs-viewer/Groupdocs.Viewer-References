@@ -5,7 +5,8 @@ description: Contains information about a file.
 type: docs
 weight: 15
 url: /java/com.groupdocs.viewer.results/fileinfo/
----```
+---
+```
 public interface FileInfo
 ```
 

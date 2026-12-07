@@ -7,6 +7,7 @@ weight: 19
 url: /java/com.groupdocs.viewer.options/
 ---
 
+
 The package provides classes to specify additional options when rendering documents.
 
 
@@ -57,6 +58,7 @@ please refer to the [GroupDocs.Viewer Documentation](../https://docs.groupdocs.c
 | [ViewOptions](../com.groupdocs.viewer.options/viewoptions) | Contains the rendering options. |
 | [VisioRenderingOptions](../com.groupdocs.viewer.options/visiorenderingoptions) | Contains options for rendering Visio documents. |
 | [Watermark](../com.groupdocs.viewer.options/watermark) | Represents a text watermark. |
+| [WebDocumentOptions](../com.groupdocs.viewer.options/webdocumentoptions) | Contains options for rendering web documents. |
 | [WordProcessingOptions](../com.groupdocs.viewer.options/wordprocessingoptions) | Provides options for rendering word processing documents. |
 
 ## Interfaces

@@ -6,6 +6,7 @@ type: docs
 weight: 27
 url: /java/com.groupdocs.viewer.options/projectmanagementoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

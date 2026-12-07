@@ -6,6 +6,7 @@ type: docs
 weight: 11
 url: /java/com.groupdocs.viewer.utils/cancellationtokensource/
 ---
+
 **Inheritance:**
 java.lang.Object
 

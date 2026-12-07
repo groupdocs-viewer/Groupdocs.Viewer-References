@@ -6,6 +6,7 @@ type: docs
 weight: 14
 url: /java/com.groupdocs.viewer/filetype/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 

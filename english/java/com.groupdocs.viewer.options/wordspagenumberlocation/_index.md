@@ -3,9 +3,10 @@ title: WordsPageNumberLocation
 second_title: GroupDocs.Viewer for Java API Reference
 description: Controls whether to forcibly apply page numbering to the loaded WordProcessing document and if yes where to place page numbers.
 type: docs
-weight: 48
+weight: 49
 url: /java/com.groupdocs.viewer.options/wordspagenumberlocation/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

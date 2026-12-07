@@ -5,7 +5,8 @@ description: Marker interface for the font sources.
 type: docs
 weight: 19
 url: /java/com.groupdocs.viewer.fonts/fontsource/
----```
+---
+```
 public interface FontSource
 ```
 

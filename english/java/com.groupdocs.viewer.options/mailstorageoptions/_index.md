@@ -6,6 +6,7 @@ type: docs
 weight: 19
 url: /java/com.groupdocs.viewer.options/mailstorageoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

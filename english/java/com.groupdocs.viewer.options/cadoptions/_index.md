@@ -6,6 +6,7 @@ type: docs
 weight: 13
 url: /java/com.groupdocs.viewer.options/cadoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```
@@ -107,6 +108,10 @@ CadOptions
 | [isEnablePerformanceConversionMode()](#isEnablePerformanceConversionMode--) | Setting this flag to true enables a special performance-oriented conversion mode for all formats within the CAD family.
  |
 | [setEnablePerformanceConversionMode(boolean enablePerformanceConversionMode)](#setEnablePerformanceConversionMode-boolean-) | Setting this flag to true enables a special performance-oriented conversion mode for all formats within the CAD family.
+ |
+| [isEnableLayeredRendering()](#isEnableLayeredRendering--) | Setting this flag to  true  enables layer-oriented rendering of CAD drawings to the HTML format: each layer is rendered with its ID, and also objects with same layer name will be grouped into top-level groups with "id" tag set to layer name.
+ |
+| [setEnableLayeredRendering(boolean enableLayeredRendering)](#setEnableLayeredRendering-boolean-) | Setting this flag to  true  enables layer-oriented rendering of CAD drawings to the HTML format: each layer is rendered with its ID, and also objects with same layer name will be grouped into top-level groups with "id" tag set to layer name.
  |
 | [equals(Object o)](#equals-java.lang.Object-) | Checks if this CadOptions object is equal to another object.
  |
@@ -501,6 +506,33 @@ Setting this flag to true enables a special performance-oriented conversion mode
 | Parameter | Type | Description |
 | --- | --- | --- |
 | enablePerformanceConversionMode | boolean |  true  to enable the performance-oriented conversion mode,  false  to disable it.
+ |
+
+### isEnableLayeredRendering() {#isEnableLayeredRendering--}
+```
+public boolean isEnableLayeredRendering()
+```
+
+
+Setting this flag to  true  enables layer-oriented rendering of CAD drawings to the HTML format: each layer is rendered with its ID, and also objects with same layer name will be grouped into top-level groups with "id" tag set to layer name. Is disabled ( false ) by default.
+
+
+**Returns:**
+boolean -  true  if layer-oriented rendering is enabled,  false  otherwise.
+
+### setEnableLayeredRendering(boolean enableLayeredRendering) {#setEnableLayeredRendering-boolean-}
+```
+public void setEnableLayeredRendering(boolean enableLayeredRendering)
+```
+
+
+Setting this flag to  true  enables layer-oriented rendering of CAD drawings to the HTML format: each layer is rendered with its ID, and also objects with same layer name will be grouped into top-level groups with "id" tag set to layer name. Is disabled ( false ) by default.
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| enableLayeredRendering | boolean |  true  to enable layer-oriented rendering,  false  to disable it.
  |
 
 ### equals(Object o) {#equals-java.lang.Object-}

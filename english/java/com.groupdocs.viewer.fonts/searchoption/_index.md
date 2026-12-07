@@ -6,6 +6,7 @@ type: docs
 weight: 21
 url: /java/com.groupdocs.viewer.fonts/searchoption/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

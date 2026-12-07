@@ -6,6 +6,7 @@ type: docs
 weight: 12
 url: /java/com.groupdocs.viewer.exception/groupdocsviewerexception/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeException, com.aspose.ms.System.Exception, com.groupdocs.foundation.exception.GroupDocsException
 ```

@@ -6,6 +6,7 @@ type: docs
 weight: 15
 url: /java/com.groupdocs.viewer.fonts/presentationfontinfo/
 ---
+
 **Inheritance:**
 java.lang.Object
 

@@ -5,7 +5,8 @@ description: Defines the methods that are required for instantiating and releasi
 type: docs
 weight: 16
 url: /java/com.groupdocs.viewer.interfaces/pagestreamfactory/
----```
+---
+```
 public interface PageStreamFactory
 ```
 

@@ -6,6 +6,7 @@ type: docs
 weight: 36
 url: /java/com.groupdocs.viewer.options/visiorenderingoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```

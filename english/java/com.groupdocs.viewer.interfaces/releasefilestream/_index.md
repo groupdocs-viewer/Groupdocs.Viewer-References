@@ -5,7 +5,8 @@ description: Releases an interface that was instantiated by the method associate
 type: docs
 weight: 17
 url: /java/com.groupdocs.viewer.interfaces/releasefilestream/
----```
+---
+```
 public interface ReleaseFileStream
 ```
 

@@ -7,6 +7,7 @@ weight: 13
 url: /java/com.groupdocs.viewer.drawing/
 ---
 
+
 The package provides types that replaces platform-specific graphics types like Color.
 
 The main classes and interfaces in this package are:

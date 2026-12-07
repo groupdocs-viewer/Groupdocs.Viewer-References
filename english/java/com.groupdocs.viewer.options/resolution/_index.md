@@ -3,9 +3,10 @@ title: Resolution
 second_title: GroupDocs.Viewer for Java API Reference
 description: Provides option to set resolution for images  output document.
 type: docs
-weight: 44
+weight: 45
 url: /java/com.groupdocs.viewer.options/resolution/
 ---
+
 **Inheritance:**
 java.lang.Object, java.lang.Enum
 ```

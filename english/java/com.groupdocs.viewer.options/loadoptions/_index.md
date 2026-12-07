@@ -6,6 +6,7 @@ type: docs
 weight: 18
 url: /java/com.groupdocs.viewer.options/loadoptions/
 ---
+
 **Inheritance:**
 java.lang.Object
 ```
